@@ -2,6 +2,10 @@
 
 On the first turn of every chat, read [CURRENT_STATE.md](CURRENT_STATE.md) before other project records. Use [README.md](README.md) for the Lab's mission, tracks, modes, and boundaries. Use [growth-ledger.md](growth-ledger.md) as the single source of truth for capability status, evidence, decisions, career signals, priorities, and reassessment.
 
+## Branch naming
+
+Use a conventional change-type prefix such as `feat/`, `fix/`, `docs/`, `refactor/`, `test/`, or `chore/`, followed by a descriptive name. For example, use `docs/lab/branch-naming` for documentation about branch names. Never use AI-agent-specific prefixes such as `codex/`, `cursor/`, or `freebuff/`.
+
 ## Session routing
 
 1. Load `CURRENT_STATE.md` first.
