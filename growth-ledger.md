@@ -1,7 +1,7 @@
 # Growth Ledger
 
 Last baseline update: 2026-09-03
-Last coordination/operating decision update: 2026-09-05 — capability levels unchanged.
+Coordination updated 2026-12-29. Capability levels unchanged.
 
 This is the broader software-engineering capability and evidence record for real-work coaching and the Core Lab. It may import read-only evidence from the Full-Stack AI Engineering Lab while preserving that evidence's original conditions and limitations. Levels change only when new evidence justifies them.
 
@@ -95,14 +95,11 @@ The next-evidence column contains candidate probes, not an assigned sequence or 
 |---|---|---|
 | Admin reservation eligibility and UX recovery | Developing | Confirm ownership, inspect implementation/tests, record product decision and outcome, and show Mahmoud's independent contribution |
 
-Package evidence into CV, LinkedIn, GitHub, portfolio, or STAR stories only after it is strong and specific.
+Send verified technical evidence with attribution and limitations to Career Intelligence for any external packaging.
 
 ## Career launch coordination — 2026-09-05
 
-- **Technical owner:** the Full-Stack Lab owns Python, backend, AI implementation, its projects, and the [four-month technical roadmap](../full-stack-ai-engineering-lab/ROADMAP.md) from 2026-09-05 to approximately 2027-01-05 at 15–20 focused hours per week.
-- **Target:** January 2027 is an evidence-dependent application launch with one strong deployed flagship and automation/backend evidence. It is not guaranteed readiness or full roadmap completion; the broader 6–9 month estimate for deep completion remains compatible. Do not rush a second project at the flagship's expense.
-- **Growth Lab ownership:** November LinkedIn reactivation and role/company tracking using established professional experience; December CV/LinkedIn packaging using only verified, defensible project evidence; January interview and targeted-application preparation and launch as evidence supports it. Preserve raw evidence and assistance limitations before making claims.
-- Coordinate within the existing capacity. Do not add a second technical roadmap, curriculum, project, weekly quota, or parallel practice stream; justified remediation replaces planned time rather than adding pressure.
+Historical planning context only. The September plan assumed 15–20 hours per week and a January 2027 application target. Its monthly commitments and time estimates are retired. See [the historical window](../full-stack-ai-engineering-lab/ROADMAP.md#four-month-execution-and-application-target). Technical milestones depend on observed outcomes. Career Intelligence owns hiring and application decisions.
 
 ## Current priority hypotheses
 
@@ -114,7 +111,9 @@ Package evidence into CV, LinkedIn, GitHub, portfolio, or STAR stories only afte
 
 ### Entry and method
 
-1. Protect the immediate Full-Stack focus: Module 4 and the DeepLearning.AI Python course first. After completion, the first Growth Lab assessment is text-first discovery, conversationally one question at a time. This supersedes the previously scheduled immediate async diagnostic and is not a hard voice interview.
+**2026-12-10 session start.** [Course completion](../full-stack-ai-engineering-lab/PROGRESS.md) with Module 4 Guided opened Discovery in Coaching Mode. Following the [independent audit handoff](audits/2026-12-10/README.md#handoff-to-the-primary-coaching-agent), the coach asked for a personally owned frontend feature or production issue. Learner evidence was pending. No rating changed. Use the [optional diagnostic](audits/2026-12-10/independent-diagnostic.md#when-to-administer) only if Discovery leaves a consequential question that real work cannot answer and the diagnostic can resolve.
+
+1. The course prerequisite is satisfied. Resume [the current Discovery question](CURRENT_STATE.md) conversationally in text. The old immediate async diagnostic remains superseded. No hard interview during Discovery.
 2. Start with Mahmoud's real professional history, responsibilities, projects, features, bugs, architectural decisions, production incidents, teamwork, and ownership. Reuse already recorded context. Distinguish what he personally decided, implemented, reviewed, delivered, and operated from team outcomes.
 3. Collect experience and available evidence before selecting a small number of scenarios. Use a real example to explore several relevant capabilities; follow up on causal reasoning, trade-offs, failures, and verification. Do not test every category in one interview or run a trivia quiz per category.
 4. Record self-reported experience separately from directly observed reasoning, inspected artifacts, and verified delivery outcomes. Preserve existing evidence, assistance, and limitations. An unanswered or untested area remains **0 — Unknown**; an unsuccessful recall or a missing artifact alone does not establish weakness. Label weakness only when observable reasoning or implementation demonstrates it.
