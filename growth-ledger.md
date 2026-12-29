@@ -111,6 +111,8 @@ Historical planning context only. The September plan assumed 15–20 hours per w
 
 ### Entry and method
 
+**2026-12-10 session start.** [Course completion](../full-stack-ai-engineering-lab/PROGRESS.md) with Module 4 Guided opened Discovery in Coaching Mode. Following the [independent audit handoff](audits/2026-12-10/README.md#handoff-to-the-primary-coaching-agent), the coach asked for a personally owned frontend feature or production issue. Learner evidence was pending. No rating changed. Use the [optional diagnostic](audits/2026-12-10/independent-diagnostic.md#when-to-administer) only if Discovery leaves a consequential question that real work cannot answer and the diagnostic can resolve.
+
 1. The course prerequisite is satisfied. Resume [the current Discovery question](CURRENT_STATE.md) conversationally in text. The old immediate async diagnostic remains superseded. No hard interview during Discovery.
 2. Start with Mahmoud's real professional history, responsibilities, projects, features, bugs, architectural decisions, production incidents, teamwork, and ownership. Reuse already recorded context. Distinguish what he personally decided, implemented, reviewed, delivered, and operated from team outcomes.
 3. Collect experience and available evidence before selecting a small number of scenarios. Use a real example to explore several relevant capabilities; follow up on causal reasoning, trade-offs, failures, and verification. Do not test every category in one interview or run a trivia quiz per category.
