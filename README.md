@@ -1,6 +1,6 @@
 # Senior Engineering Growth Lab
 
-The Growth Lab develops and audits Mahmoud's general software-engineering capability through evidence. It preserves the original Side Track habit: start with real features, bugs, requirements, trade-offs, and production decisions from his frontend work.
+Use the [Full-Stack lab](../full-stack-ai-engineering-lab/START_HERE.md) for ordinary engineering sessions. This specialist repository develops transferable judgment through real features, bugs, requirements, trade-offs and production decisions.
 
 It coordinates with the sibling Full-Stack AI Engineering Lab rather than duplicating it. That Lab owns Python, backend/FastAPI, SQL/Postgres in project context, LLM systems, AI application implementation, and their learning sequence. The Growth Lab imports relevant evidence while concentrating on transferable engineering judgment.
 
@@ -28,7 +28,7 @@ Do not turn every work story into a lecture. Extract the hidden principle and up
 
 ### Track B — Capability Audit & Core Lab
 
-Begin with the text-first **Engineering Discovery Interview** in [growth-ledger.md](growth-ledger.md) after Module 4 and the DeepLearning.AI Python course are complete. Collect real experience first, then use a few selected scenarios across relevant capabilities; existing async/concurrency and testing priorities are hypotheses. After discovery, develop the selected capabilities through real workplace cases and justified Full-Stack project problems. Use short code reading, debugging, implementation, refactoring, design defense, and changed-context checks when evidence justifies them:
+Follow the [Discovery checkpoint](CURRENT_STATE.md) and the ledger's method. After discovery, reinforce selected capabilities through real work and justified Full-Stack project decisions. Use focused code reading, debugging, refactoring and changed-context checks when evidence warrants them.
 
 ```text
 Real problem/constraint → inspect evidence → relevant concept → implement → debug/refactor
@@ -69,12 +69,10 @@ The two Labs contribute to one capability picture while retaining clear ownershi
 | Full-Stack AI Engineering Lab owns | Senior Engineering Growth Lab owns |
 |---|---|
 | Python, backend, AI implementation, and their curriculum | Broader SWE depth, frontend, architecture, CS fundamentals, and system design |
-| Practice and projects that specifically reinforce those domains | Senior judgment, real-work analysis, leadership, interview readiness, and broader CV/LinkedIn/application preparation |
+| Technical practice, product implementation and retention | Workplace cases, requirements, debugging, regression strategy, design decisions and engineering ownership |
 | Its detailed learning records and artifact evidence | The broader capability profile and cross-domain interpretation of that evidence |
 
-When current evidence in Python, backend, AI, debugging, testing, deployment, or project work matters, first consult the sibling Lab's read-only `PROGRESS.md`, `CAREER_EVIDENCE.md`, and `ROADMAP.md`. Inspect deeper files only when a specific claim needs verification. Imported evidence keeps its original conditions and limitations; a status label is never upgraded merely because it appears in another ledger.
-
-If a gap belongs in Python, backend, or AI practice, this Lab emits a concise **Cross-Project Handoff** with the observed gap, evidence, why it matters, and suggested practice. The sibling Lab decides where that practice fits its roadmap; this Lab does not create a parallel curriculum.
+Use [the cross-project evidence rules](AGENTS.md#cross-project-evidence) to examine the original work and avoid duplicate scoring. Career Intelligence manages applications and role-specific preparation. ITIDA × Sprints remains independent.
 
 ## Modes used when appropriate
 
@@ -84,15 +82,11 @@ If a gap belongs in Python, backend, or AI practice, this Lab emits a concise **
 - **Incident:** symptoms first; observe, hypothesize, isolate, mitigate, fix, prevent recurrence, and summarize.
 - **Architecture Defense:** defend boundaries and trade-offs without buzzwords.
 - **Hard Interview:** after discovery, use voice-based hard interviews at meaningful project, project-defense, or interview-readiness milestones; no teaching or normal hints during the interview, with structured feedback afterward.
-- **Market Calibration:** every 4–6 weeks or at a milestone, use repeated target-role signals rather than one listing or trend.
+- **Market context:** consider repeated signals from Career Intelligence only when they affect a capability decision.
 
 ## Chat continuity
 
-Project files—not chat history—hold durable learner state. A fresh chat starts with [CURRENT_STATE.md](CURRENT_STATE.md), then loads only the ledger sections and supporting records required for its task. Deeper history is consulted only when a decision needs it; cross-project work follows the same summary-first rule.
-
-Continue a chat while its outcome and reasoning context remain coherent. Recommend a clearly named fresh chat when the thread becomes noisy or repetitive, crosses a major milestone, begins a distinct outcome, or would benefit from clean context. Calendar dates and message counts are not split criteria.
-
-Before recommending a new chat, persist meaningful evidence and decisions, synchronize the ledger and priorities, record unresolved gaps and the exact next action, and update `CURRENT_STATE.md`. Then provide a one-line opener directing the fresh chat to that file and its recorded action.
+[CURRENT_STATE.md](CURRENT_STATE.md) is the short specialist resume pointer. [growth-ledger.md](growth-ledger.md) owns the evidence. Update the pointer when the next action changes. Keep ordinary implementation sessions in Full-Stack.
 
 ## Workspace
 
@@ -107,4 +101,4 @@ senior-engineering-growth-lab/
 └── checklists/         # Reusable workflow prompts when needed
 ```
 
-Start from [CURRENT_STATE.md](CURRENT_STATE.md) and its completion trigger. Consult the preserved [Day 1 foundations](daily-revision/day-01-foundations.md) only when relevant. Keep documentation lightweight: record only material that changes future decisions.
+Consult the preserved [Day 1 foundations](daily-revision/day-01-foundations.md) only when relevant. Record only material that changes future decisions.
